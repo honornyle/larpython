@@ -1,3 +1,4 @@
 # larpython
 list of all my python projects
-note i made only for discord.py-self
+
+note i made them only for discord.py-self
