@@ -5,7 +5,7 @@ import time as tm
 rng = random.Random()
 
 token = "token"
-ownerid = 1085494937514160198
+ownerid = INPUT_ID_HERE
 
 bdir = os.path.dirname(os.path.abspath(__file__))
 fpath = os.path.join(bdir, "flag.json"); spath = os.path.join(bdir, "scores.json")
